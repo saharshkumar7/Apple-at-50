@@ -4,7 +4,7 @@
 
 **A scroll-driven concept site celebrating fifty years of Apple, from a garage in 1976 to the 2026 lineup.**
 
-[![Live demo](https://img.shields.io/badge/live-demo-0071e3?style=for-the-badge&logo=githubpages&logoColor=white)](https://saharshkumar7.github.io/apple-at-50/)
+[![Live demo](https://img.shields.io/badge/live-demo-0071e3?style=for-the-badge&logo=githubpages&logoColor=white)](https://saharshkumar7.github.io/Apple-at-50/)
 [![Deploy](https://img.shields.io/github/actions/workflow/status/saharshkumar7/apple-at-50/deploy.yml?branch=main&style=for-the-badge&label=deploy)](https://github.com/saharshkumar7/apple-at-50/actions/workflows/deploy.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1d1d1f?style=for-the-badge)](LICENSE)
 
@@ -14,7 +14,7 @@
 ![Node](https://img.shields.io/badge/Node-26_LTS-5fa04e?logo=nodedotjs&logoColor=white)
 ![Zero dependencies](https://img.shields.io/badge/runtime_dependencies-0-30d158)
 
-### [**→ View the live site**](https://saharshkumar7.github.io/apple-at-50/)
+### [**→ View the live site**](https://saharshkumar7.github.io/Apple-at-50/)
 
 </div>
 
@@ -93,7 +93,7 @@ Every push to `main` triggers [`.github/workflows/deploy.yml`](.github/workflows
 **One-time setup:** in the repository go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**. After that the site publishes itself at:
 
 ```
-https://saharshkumar7.github.io/apple-at-50/
+https://saharshkumar7.github.io/Apple-at-50/
 ```
 
 ## Project structure
